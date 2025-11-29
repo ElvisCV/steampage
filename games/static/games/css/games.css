@@ -1,0 +1,101 @@
+/* Estilos específicos para la sección de juegos */
+
+.game-card {
+    border: 2px solid transparent;
+    transition: all 0.4s ease;
+    background: white;
+}
+
+.game-card:hover {
+    border-color: #1b2838;
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(27, 40, 56, 0.3);
+}
+
+.game-img {
+    width: 100%;
+    height: auto;  
+    min-height: 200px;  
+    max-height: 300px;  
+    object-fit: cover;
+    background-color: #1a1a1a;  
+    padding: 0;
+    transition: transform 0.3s ease;
+}
+
+.game-card:hover .game-img {
+    transform: scale(1.05);
+}
+
+.game-card .card-title {
+    color: #1b2838;
+    font-size: 1.3rem;
+    margin-bottom: 15px;
+}
+
+.game-card .card-text {
+    color: #666;
+    line-height: 1.6;
+}
+
+/* Paginación personalizada */
+.pagination .page-link {
+    color: #1b2838;
+    border-color: #ddd;
+    transition: all 0.3s ease;
+}
+
+.pagination .page-link:hover {
+    background-color: #1b2838;
+    border-color: #1b2838;
+    color: white;
+}
+
+.pagination .page-item.active .page-link {
+    background-color: #1b2838;
+    border-color: #1b2838;
+    color: white;
+    font-weight: 700;
+}
+
+.pagination .page-item.disabled .page-link {
+    background-color: #f5f5f5;
+    border-color: #ddd;
+    color: #6c757d;
+}
+
+/* Animación de carga */
+@keyframes gameLoad {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.game-card {
+    animation: gameLoad 0.6s ease-out;
+}
+
+/* Delay escalonado para cada card */
+.game-card:nth-child(1) { animation-delay: 0.1s; }
+.game-card:nth-child(2) { animation-delay: 0.2s; }
+.game-card:nth-child(3) { animation-delay: 0.3s; }
+.game-card:nth-child(4) { animation-delay: 0.4s; }
+.game-card:nth-child(5) { animation-delay: 0.5s; }
+.game-card:nth-child(6) { animation-delay: 0.6s; }
+
+/* Responsive */
+@media (max-width: 768px) {
+    .game-img {
+        height: 200px;
+    }
+    
+    .game-card .card-title {
+        font-size: 1.1rem;
+    }
+}
+

@@ -1,0 +1,107 @@
+{% extends 'core/base.html' %}
+{% load static %}
+
+{% block title %}Inicio - Steam Games{% endblock %}
+
+{% block content %}
+<!-- Hero Section -->
+<section class="hero-section position-relative">
+    <div class="container-fluid p-0">
+        <div class="row g-0">
+            <div class="col-12 position-relative" style="z-index: 1;">
+                <img src="https://cdn.akamai.steamstatic.com/steam/apps/730/header.jpg" 
+                     class="img-fluid w-100" style="height: 70vh; object-fit: cover; filter: brightness(0.5);" alt="Steam"
+                     onerror="this.src='https://cdn.akamai.steamstatic.com/steam/apps/292030/header.jpg'">
+                <div class="position-absolute top-0 start-0 w-100 h-100 d-flex align-items-center" 
+                     style="background: rgba(27, 40, 56, 0.5); z-index: 10;">
+                    <div class="container text-white text-center" style="position: relative; z-index: 11;">
+                        <h1 class="display-3 brand-font mb-4 text-white">STEAM GAMES</h1>
+                        <p class="lead mb-4 fs-3">Descubre. Explora. Juega.</p>
+                        <p class="mb-4">Tu catálogo completo de los mejores juegos de Steam</p>
+                        <a href="{% url 'games:game_list' %}" class="btn btn-steam btn-lg me-2">
+                            <i class="fab fa-steam me-2"></i>Ver Catálogo
+                        </a>
+                        <a href="{% url 'core:about' %}" class="btn btn-outline-light btn-lg">
+                            <i class="fas fa-info-circle me-2"></i>Sobre Steam
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Características de Steam -->
+<section class="py-5 bg-steam text-light">
+    <div class="container">
+        <h2 class="text-center brand-font mb-5 text-white">CARACTERÍSTICAS DE STEAM</h2>
+        <div class="row">
+            <div class="col-md-4 text-center mb-4">
+                <div class="feature-box p-4">
+                    <i class="fab fa-steam fs-1 text-white mb-3"></i>
+                    <h4 class="brand-font">Plataforma Completa</h4>
+                    <p>La plataforma de juegos digitales más grande del mundo con miles de títulos disponibles</p>
+                </div>
+            </div>
+            <div class="col-md-4 text-center mb-4">
+                <div class="feature-box p-4">
+                    <i class="fas fa-users fs-1 text-white mb-3"></i>
+                    <h4 class="brand-font">Comunidad Activa</h4>
+                    <p>Conecta con millones de jugadores, únete a grupos y participa en eventos comunitarios</p>
+                </div>
+            </div>
+            <div class="col-md-4 text-center mb-4">
+                <div class="feature-box p-4">
+                    <i class="fas fa-tags fs-1 text-white mb-3"></i>
+                    <h4 class="brand-font">Ofertas y Descuentos</h4>
+                    <p>Grandes rebajas durante eventos como Summer Sale, Winter Sale y ofertas diarias</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Estadísticas -->
+<section class="py-5">
+    <div class="container">
+        <div class="row text-center">
+            <div class="col-md-3 mb-4">
+                <div class="stat-box">
+                    <h2 class="display-4 text-steam brand-font">50,000+</h2>
+                    <p class="lead">Juegos Disponibles</p>
+                </div>
+            </div>
+            <div class="col-md-3 mb-4">
+                <div class="stat-box">
+                    <h2 class="display-4 text-steam brand-font">120M+</h2>
+                    <p class="lead">Usuarios Activos</p>
+                </div>
+            </div>
+            <div class="col-md-3 mb-4">
+                <div class="stat-box">
+                    <h2 class="display-4 text-steam brand-font">30M+</h2>
+                    <p class="lead">Jugadores Diarios</p>
+                </div>
+            </div>
+            <div class="col-md-3 mb-4">
+                <div class="stat-box">
+                    <h2 class="display-4 text-steam brand-font">200+</h2>
+                    <p class="lead">Países</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Call to Action -->
+<section class="py-5 bg-steam text-white">
+    <div class="container text-center">
+        <h2 class="brand-font mb-4">¿Listo para Explorar el Catálogo?</h2>
+        <p class="lead mb-4">Descubre los mejores juegos disponibles en Steam</p>
+        <a href="{% url 'games:game_list' %}" class="btn btn-light btn-lg">
+            <i class="fab fa-steam me-2"></i>Explorar Catálogo
+        </a>
+    </div>
+</section>
+{% endblock %}
+

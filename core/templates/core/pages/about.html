@@ -1,0 +1,129 @@
+{% extends 'core/base.html' %}
+
+{% block title %}Sobre Steam - Steam Games{% endblock %}
+
+{% block content %}
+<!-- Banner Section -->
+<section class="py-5 bg-steam text-white">
+    <div class="container text-center">
+        <h1 class="brand-font display-4 mb-3 text-white">STEAM</h1>
+        <p class="lead">La plataforma de juegos digitales líder mundial</p>
+    </div>
+</section>
+
+<!-- Historia de Steam -->
+<section class="py-5">
+    <div class="container">
+        <div class="row align-items-center mb-5">
+            <div class="col-lg-6">
+                <img src="https://cdn.akamai.steamstatic.com/steam/apps/730/header.jpg" 
+                     class="img-fluid rounded shadow" alt="Steam"
+                     onerror="this.src='https://cdn.akamai.steamstatic.com/steam/apps/570/header.jpg'">
+            </div>
+            <div class="col-lg-6">
+                <h2 class="brand-font text-steam mb-4">¿Qué es Steam?</h2>
+                <p class="mb-3">Steam es una plataforma de distribución digital desarrollada por Valve Corporation. Lanzada en 2003, se ha convertido en la plataforma de juegos PC más grande del mundo.</p>
+                <p class="mb-3">Steam ofrece una amplia gama de funcionalidades, incluyendo la instalación y actualización automática de juegos, comunidades de jugadores, almacenamiento en la nube, y comunicación en tiempo real.</p>
+                <p><strong>Con más de 50,000 juegos disponibles y millones de usuarios activos, Steam es el destino principal para los jugadores de PC.</strong></p>
+            </div>
+        </div>
+        
+        <div class="row align-items-center">
+            <div class="col-lg-6 order-lg-2">
+                <img src="https://cdn.akamai.steamstatic.com/steam/apps/292030/header.jpg" 
+                     class="img-fluid rounded shadow" alt="Steam Works"
+                     onerror="this.src='https://cdn.akamai.steamstatic.com/steam/apps/1245620/header.jpg'">
+            </div>
+            <div class="col-lg-6 order-lg-1">
+                <h2 class="brand-font text-steam mb-4">Características Principales</h2>
+                <p class="mb-3">Steam ofrece una experiencia completa de gaming: biblioteca de juegos, logros, capturas de pantalla, transmisión en vivo, y mucho más.</p>
+                <p class="mb-3">La plataforma también incluye Steam Workshop, donde los jugadores pueden compartir y descargar contenido creado por la comunidad, como mods, mapas y objetos personalizados.</p>
+                <div class="d-flex align-items-center">
+                    <i class="fab fa-steam fs-3 text-steam me-3"></i>
+                    <span><strong>Sistema de recomendaciones inteligente basado en tus preferencias de juego</strong></span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Características Clave -->
+<section class="py-5 bg-light">
+    <div class="container">
+        <h2 class="brand-font text-center text-steam mb-5">CARACTERÍSTICAS CLAVE</h2>
+        <div class="row">
+            <div class="col-md-4 text-center mb-4">
+                <i class="fas fa-gamepad fs-1 text-steam mb-3"></i>
+                <h4 class="brand-font">Biblioteca Digital</h4>
+                <p>Accede a todos tus juegos desde cualquier PC con tu cuenta de Steam</p>
+            </div>
+            <div class="col-md-4 text-center mb-4">
+                <i class="fas fa-cloud fs-1 text-steam mb-3"></i>
+                <h4 class="brand-font">Almacenamiento en la Nube</h4>
+                <p>Guarda tus partidas y configuraciones en la nube automáticamente</p>
+            </div>
+            <div class="col-md-4 text-center mb-4">
+                <i class="fas fa-comments fs-1 text-steam mb-3"></i>
+                <h4 class="brand-font">Comunidad</h4>
+                <p>Únete a grupos, chatea con amigos y participa en foros</p>
+            </div>
+            <div class="col-md-4 text-center mb-4">
+                <i class="fas fa-trophy fs-1 text-steam mb-3"></i>
+                <h4 class="brand-font">Logros</h4>
+                <p>Desbloquea logros y muestra tu progreso a otros jugadores</p>
+            </div>
+            <div class="col-md-4 text-center mb-4">
+                <i class="fas fa-shopping-cart fs-1 text-steam mb-3"></i>
+                <h4 class="brand-font">Tienda Integrada</h4>
+                <p>Compra juegos, DLCs y contenido adicional directamente desde la plataforma</p>
+            </div>
+            <div class="col-md-4 text-center mb-4">
+                <i class="fas fa-broadcast-tower fs-1 text-steam mb-3"></i>
+                <h4 class="brand-font">Transmisión</h4>
+                <p>Transmite tus partidas en vivo y comparte tus momentos de juego</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Eventos -->
+<section class="py-5">
+    <div class="container">
+        <h2 class="brand-font text-center text-steam mb-5">EVENTOS Y OFERTAS</h2>
+        <div class="row">
+            <div class="col-md-6 mb-4">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h5 class="card-title brand-font"><i class="fas fa-sun me-2 text-warning"></i>Summer Sale</h5>
+                        <p class="card-text">La venta de verano más grande del año con descuentos masivos en miles de juegos.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 mb-4">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h5 class="card-title brand-font"><i class="fas fa-snowflake me-2 text-primary"></i>Winter Sale</h5>
+                        <p class="card-text">Ofertas navideñas con los mejores descuentos para cerrar el año.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 mb-4">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h5 class="card-title brand-font"><i class="fas fa-calendar-alt me-2 text-danger"></i>Ofertas Diarias</h5>
+                        <p class="card-text">Descuentos especiales todos los días en juegos seleccionados.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 mb-4">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h5 class="card-title brand-font"><i class="fas fa-gift me-2 text-success"></i>Eventos Especiales</h5>
+                        <p class="card-text">Participa en eventos temáticos y obtén recompensas exclusivas.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}

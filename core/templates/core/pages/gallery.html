@@ -1,0 +1,177 @@
+{% extends 'core/base.html' %}
+
+{% block title %}Galería - Steam Games{% endblock %}
+
+{% block content %}
+<!-- Banner Section -->
+<section class="py-5 bg-steam text-white">
+    <div class="container text-center">
+        <h1 class="brand-font display-4 mb-3 text-white">GALERÍA</h1>
+        <p class="lead">Imágenes y capturas de los mejores juegos de Steam</p>
+    </div>
+</section>
+
+<!-- Filtros -->
+<section class="py-4 bg-light">
+    <div class="container">
+        <div class="text-center">
+            <button class="btn btn-steam me-2 mb-2 filter-btn active" data-filter="all">Todas</button>
+            <button class="btn btn-outline-steam me-2 mb-2 filter-btn" data-filter="action">Acción</button>
+            <button class="btn btn-outline-steam me-2 mb-2 filter-btn" data-filter="rpg">RPG</button>
+            <button class="btn btn-outline-steam me-2 mb-2 filter-btn" data-filter="strategy">Estrategia</button>
+            <button class="btn btn-outline-steam me-2 mb-2 filter-btn" data-filter="indie">Indie</button>
+        </div>
+    </div>
+</section>
+
+<!-- Galería de Imágenes -->
+<section class="py-5">
+    <div class="container">
+        <div class="row g-4" id="gallery">
+            <!-- Acción -->
+            <div class="col-lg-4 col-md-6 gallery-item" data-category="action">
+                <div class="card h-100 shadow-sm">
+                    <img src="https://cdn.akamai.steamstatic.com/steam/apps/730/header.jpg" 
+                         class="card-img-top" alt="Counter-Strike 2">
+                    <div class="card-body">
+                        <h5 class="card-title brand-font">Counter-Strike 2</h5>
+                        <p class="card-text">Shooter táctico competitivo</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-lg-4 col-md-6 gallery-item" data-category="action">
+                <div class="card h-100 shadow-sm">
+                    <img src="https://cdn.akamai.steamstatic.com/steam/apps/1174180/header.jpg" 
+                         class="card-img-top" alt="Red Dead Redemption 2">
+                    <div class="card-body">
+                        <h5 class="card-title brand-font">Red Dead Redemption 2</h5>
+                        <p class="card-text">Aventura del lejano oeste</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- RPG -->
+            <div class="col-lg-4 col-md-6 gallery-item" data-category="rpg">
+                <div class="card h-100 shadow-sm">
+                    <img src="https://cdn.akamai.steamstatic.com/steam/apps/292030/header.jpg" 
+                         class="card-img-top" alt="The Witcher 3">
+                    <div class="card-body">
+                        <h5 class="card-title brand-font">The Witcher 3</h5>
+                        <p class="card-text">RPG de mundo abierto épico</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-lg-4 col-md-6 gallery-item" data-category="rpg">
+                <div class="card h-100 shadow-sm">
+                    <img src="https://cdn.akamai.steamstatic.com/steam/apps/1245620/header.jpg" 
+                         class="card-img-top" alt="ELDEN RING">
+                    <div class="card-body">
+                        <h5 class="card-title brand-font">ELDEN RING</h5>
+                        <p class="card-text">RPG de acción de mundo abierto</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Estrategia -->
+            <div class="col-lg-4 col-md-6 gallery-item" data-category="strategy">
+                <div class="card h-100 shadow-sm">
+                    <img src="https://cdn.akamai.steamstatic.com/steam/apps/236850/header.jpg" 
+                         class="card-img-top" alt="Europa Universalis IV">
+                    <div class="card-body">
+                        <h5 class="card-title brand-font">Europa Universalis IV</h5>
+                        <p class="card-text">Estrategia histórica profunda</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-lg-4 col-md-6 gallery-item" data-category="strategy">
+                <div class="card h-100 shadow-sm">
+                    <img src="https://cdn.akamai.steamstatic.com/steam/apps/289070/header.jpg" 
+                         class="card-img-top" alt="Sid Meier's Civilization VI">
+                    <div class="card-body">
+                        <h5 class="card-title brand-font">Civilization VI</h5>
+                        <p class="card-text">Construye tu imperio</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Indie -->
+            <div class="col-lg-4 col-md-6 gallery-item" data-category="indie">
+                <div class="card h-100 shadow-sm">
+                    <img src="https://cdn.akamai.steamstatic.com/steam/apps/413150/header.jpg" 
+                         class="card-img-top" alt="Stardew Valley">
+                    <div class="card-body">
+                        <h5 class="card-title brand-font">Stardew Valley</h5>
+                        <p class="card-text">Simulación de granja relajante</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-lg-4 col-md-6 gallery-item" data-category="indie">
+                <div class="card h-100 shadow-sm">
+                    <img src="https://cdn.akamai.steamstatic.com/steam/apps/367520/header.jpg" 
+                         class="card-img-top" alt="Hollow Knight">
+                    <div class="card-body">
+                        <h5 class="card-title brand-font">Hollow Knight</h5>
+                        <p class="card-text">Aventura de acción indie</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-lg-4 col-md-6 gallery-item" data-category="action">
+                <div class="card h-100 shadow-sm">
+                    <img src="https://cdn.akamai.steamstatic.com/steam/apps/271590/header.jpg" 
+                         class="card-img-top" alt="Grand Theft Auto V">
+                    <div class="card-body">
+                        <h5 class="card-title brand-font">Grand Theft Auto V</h5>
+                        <p class="card-text">Mundo abierto criminal</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}
+
+{% block extra_js %}
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    const galleryItems = document.querySelectorAll('.gallery-item');
+    
+    filterButtons.forEach(button => {
+        button.addEventListener('click', function() {
+            // Remover clase active de todos los botones
+            filterButtons.forEach(btn => {
+                btn.classList.remove('active');
+                btn.classList.remove('btn-steam');
+                btn.classList.add('btn-outline-steam');
+            });
+            
+            // Agregar clase active al botón clickeado
+            this.classList.add('active');
+            this.classList.add('btn-steam');
+            this.classList.remove('btn-outline-steam');
+            
+            const filter = this.getAttribute('data-filter');
+            
+            galleryItems.forEach(item => {
+                if (filter === 'all' || item.getAttribute('data-category') === filter) {
+                    item.style.display = 'block';
+                } else {
+                    item.style.display = 'none';
+                }
+            });
+        });
+    });
+});
+</script>
+{% endblock %}
+
+
+
+
+

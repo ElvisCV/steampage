@@ -1,0 +1,67 @@
+{% extends 'core/base.html' %}
+{% load crispy_forms_tags %}
+
+{% block title %}Registro {{ user_type }} - Steam Games{% endblock %}
+
+{% block content %}
+<!-- Banner Section -->
+<section class="py-5 bg-steam text-white">
+    <div class="container text-center">
+        <h1 class="brand-font display-4 mb-3 text-white">
+            <i class="fas fa-user-plus me-3"></i>REGISTRO {{ user_type|upper }}
+        </h1>
+        <p class="lead">{{ description }}</p>
+    </div>
+</section>
+
+<!-- Formulario de Registro -->
+<section class="py-5">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                <div class="card shadow">
+                    <div class="card-body p-4">
+                        <h2 class="brand-font text-steam mb-4">Crear Cuenta de {{ user_type }}</h2>
+                        <p class="text-muted mb-4">
+                            Completa el siguiente formulario para registrarte como {{ user_type|lower }}.
+                            Podrás acceder al panel de administración de Django.
+                        </p>
+                        
+                        {% if messages %}
+                        <div class="mb-4">
+                            {% for message in messages %}
+                            <div class="alert alert-{{ message.tags }} alert-dismissible fade show" role="alert">
+                                {{ message }}
+                                <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+                            </div>
+                            {% endfor %}
+                        </div>
+                        {% endif %}
+                        
+                        <form method="post">
+                            {% csrf_token %}
+                            {% crispy form %}
+                        </form>
+                        
+                        <div class="mt-4 text-center">
+                            <p class="text-muted">
+                                ¿Ya tienes una cuenta? 
+                                <a href="{% url 'admin:login' %}" class="text-steam">Inicia sesión aquí</a>
+                            </p>
+                            <p class="text-muted">
+                                ¿Quieres registrarte como 
+                                {% if user_type == 'Editor' %}
+                                    <a href="{% url 'core:register_moderator' %}" class="text-steam">Moderador</a>?
+                                {% else %}
+                                    <a href="{% url 'core:register_editor' %}" class="text-steam">Editor</a>?
+                                {% endif %}
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}
+

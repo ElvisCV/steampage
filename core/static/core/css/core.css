@@ -1,0 +1,249 @@
+/* Variables de Colores Steam */
+:root {
+    --steam-dark: #1b2838;
+    --steam-blue: #171a21;
+    --steam-light-blue: #66c0f4;
+    --steam-accent: #1b2838;
+    --steam-text: #c7d5e0;
+    --steam-green: #5c7e10;
+}
+
+/* Fuentes */
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #f5f5f5;
+}
+
+.brand-font {
+    font-family: 'Rajdhani', sans-serif;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+/* Colores Steam */
+.bg-steam {
+    background-color: var(--steam-dark) !important;
+}
+
+.text-steam {
+    color: var(--steam-dark) !important;
+}
+
+.text-steam-light {
+    color: var(--steam-light-blue) !important;
+}
+
+.btn-steam {
+    background-color: var(--steam-dark);
+    border-color: var(--steam-dark);
+    color: white;
+    transition: all 0.3s ease;
+}
+
+.btn-steam:hover {
+    background-color: var(--steam-blue);
+    border-color: var(--steam-blue);
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(27, 40, 56, 0.3);
+}
+
+.btn-outline-steam {
+    border-color: var(--steam-dark);
+    color: var(--steam-dark);
+    transition: all 0.3s ease;
+}
+
+.btn-outline-steam:hover {
+    background-color: var(--steam-dark);
+    border-color: var(--steam-dark);
+    color: white;
+}
+
+.bg-steam-light {
+    background-color: var(--steam-light-blue) !important;
+}
+
+/* Navbar */
+.navbar {
+    z-index: 1000;
+    position: relative;
+}
+
+.navbar-brand {
+    font-family: 'Rajdhani', sans-serif;
+    font-weight: 700;
+    font-size: 1.5rem;
+    letter-spacing: 2px;
+}
+
+.navbar-dark {
+    background-color: var(--steam-dark) !important;
+}
+
+.navbar-dark .navbar-nav .nav-link {
+    color: rgba(255, 255, 255, 0.8);
+    transition: color 0.3s ease;
+    font-weight: 500;
+}
+
+.navbar-dark .navbar-nav .nav-link:hover {
+    color: var(--steam-light-blue);
+}
+
+.navbar-dark .navbar-nav .nav-link.active {
+    color: var(--steam-light-blue);
+}
+
+/* Hero Section */
+.hero-section {
+    position: relative;
+    overflow: hidden;
+    z-index: 1;
+}
+
+body {
+    padding-top: 0;
+    margin: 0;
+}
+
+main {
+    position: relative;
+    z-index: 1;
+}
+
+/* Feature Boxes */
+.feature-box {
+    background: rgba(27, 40, 56, 0.1);
+    border-radius: 10px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 1px solid rgba(102, 192, 244, 0.2);
+}
+
+.feature-box:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 30px rgba(27, 40, 56, 0.3);
+    border-color: var(--steam-light-blue);
+}
+
+/* Stat Boxes */
+.stat-box {
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+    border: 2px solid transparent;
+}
+
+.stat-box:hover {
+    transform: scale(1.05);
+    border-color: var(--steam-light-blue);
+}
+
+/* Cards */
+.card {
+    border: none;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(27, 40, 56, 0.2);
+}
+
+/* Filter Buttons */
+.filter-btn {
+    transition: all 0.3s ease;
+    font-weight: 600;
+}
+
+.filter-btn.active {
+    transform: scale(1.05);
+    background-color: var(--steam-dark) !important;
+    border-color: var(--steam-dark) !important;
+}
+
+/* Accordion */
+.accordion-button {
+    font-weight: 600;
+    background-color: #f8f9fa;
+}
+
+.accordion-button:not(.collapsed) {
+    background-color: var(--steam-dark);
+    color: white;
+}
+
+.accordion-button:focus {
+    box-shadow: none;
+    border-color: var(--steam-dark);
+}
+
+/* Footer */
+footer {
+    background-color: var(--steam-dark) !important;
+}
+
+footer a {
+    transition: color 0.3s ease;
+}
+
+footer a:hover {
+    color: var(--steam-light-blue) !important;
+}
+
+/* Social Media Icons */
+.social-media a {
+    transition: all 0.3s ease;
+}
+
+.social-media a:hover {
+    color: var(--steam-light-blue) !important;
+    transform: translateY(-3px);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .hero-section img {
+        height: 50vh !important;
+    }
+    
+    .display-3 {
+        font-size: 2.5rem;
+    }
+    
+    .display-4 {
+        font-size: 2rem;
+    }
+}
+
+/* Animaciones */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.card, .feature-box, .stat-box {
+    animation: fadeIn 0.6s ease-out;
+}
+
+/* Smooth Scroll */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Estilos para imágenes de galería */
+.card-img-top {
+    height: 250px;
+    object-fit: contain !important;
+    object-position: center;
+    background-color: #1a1a1a;
+    padding: 10px;
+}

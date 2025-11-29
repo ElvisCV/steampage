@@ -1,0 +1,41 @@
+<footer class="bg-dark text-light py-5 mt-5">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-4 mb-4">
+                <h5 class="brand-font text-steam-light">
+                    <i class="fab fa-steam me-2"></i>STEAM GAMES
+                </h5>
+                <p class="mb-3">Tu catálogo completo de juegos de Steam. Descubre los mejores títulos, precios y información detallada.</p>
+                {% include 'core/includes/social_media.html' %}
+            </div>
+            
+            <div class="col-lg-4 mb-4">
+                <h6 class="text-steam-light mb-3">Enlaces Rápidos</h6>
+                <ul class="list-unstyled">
+                    <li><a href="{% url 'core:home' %}" class="text-light text-decoration-none">Inicio</a></li>
+                    <li><a href="{% url 'core:about' %}" class="text-light text-decoration-none">Sobre Steam</a></li>
+                    <li><a href="{% url 'games:game_list' %}" class="text-light text-decoration-none">Juegos</a></li>
+                    <li><a href="{% url 'core:gallery' %}" class="text-light text-decoration-none">Galeria</a></li>
+                    <li><a href="{% url 'core:faq' %}" class="text-light text-decoration-none">FAQ</a></li>
+                </ul>
+            </div>
+            
+            <div class="col-lg-4 mb-4">
+                <h6 class="text-warning mb-3">Informacion</h6>
+                <p class="mb-2"><i class="fab fa-steam me-2"></i>Plataforma: Steam</p>
+                <p class="mb-2"><i class="fas fa-building me-2"></i>Desarrollado por: Valve Corporation</p>
+                <p class="mb-0"><i class="fas fa-info-circle me-2"></i>Catálogo no oficial</p>
+            </div>
+        </div>
+        
+        <hr class="my-4 border-secondary">
+        <div class="row align-items-center">
+            <div class="col-md-6">
+                <p class="mb-0">2025 Steam Games. Proyecto educativo Django.</p>
+            </div>
+            <div class="col-md-6 text-md-end">
+                <small class="text-muted">Desarrollado con Django y Bootstrap</small>
+            </div>
+        </div>
+    </div>
+</footer>

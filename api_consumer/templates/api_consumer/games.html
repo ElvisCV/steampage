@@ -1,0 +1,83 @@
+{% extends 'core/base.html' %}
+{% load static %}
+
+{% block title %}Juegos desde API - Steam Games{% endblock %}
+
+{% block content %}
+<!-- Banner Section -->
+<section class="py-5 bg-steam text-white">
+    <div class="container text-center">
+        <h1 class="brand-font display-4 mb-3 text-white">
+            <i class="fas fa-code me-3"></i>JUEGOS DESDE API
+        </h1>
+        <p class="lead">Datos obtenidos desde la API local</p>
+        <p class="text-light">Total de juegos: {{ count }}</p>
+        <p class="text-light small">API URL: {{ api_url }}</p>
+    </div>
+</section>
+
+{% if error %}
+<!-- Error Section -->
+<section class="py-5">
+    <div class="container">
+        <div class="alert alert-danger" role="alert">
+            <i class="fas fa-exclamation-triangle me-2"></i>{{ error }}
+        </div>
+    </div>
+</section>
+{% else %}
+
+<!-- Listado de Juegos desde API -->
+<section class="py-5">
+    <div class="container">
+        {% if games %}
+        <div class="row g-4">
+            {% for game in games %}
+            <div class="col-lg-6 col-xl-4">
+                <div class="card game-card h-100 shadow-sm">
+                    <div class="card-body">
+                        <h5 class="card-title brand-font text-steam">{{ game.name }}</h5>
+                        {% if game.category %}
+                        <span class="badge bg-steam-light mb-2">{{ game.category }}</span>
+                        {% endif %}
+                        <p class="card-text">{{ game.description|slice:":100" }}...</p>
+                        <div class="d-flex justify-content-between align-items-center mb-2">
+                            {% if game.price %}
+                            <span class="text-success fw-bold">
+                                <i class="fas fa-dollar-sign me-1"></i>${{ game.price }}
+                            </span>
+                            {% else %}
+                            <span class="text-muted">Gratis</span>
+                            {% endif %}
+                            {% if game.developer %}
+                            <small class="text-muted">
+                                <i class="fas fa-code me-1"></i>{{ game.developer }}
+                            </small>
+                            {% endif %}
+                        </div>
+                        {% if game.steam_url %}
+                        <a href="{{ game.steam_url }}" target="_blank" class="btn btn-sm btn-steam w-100">
+                            <i class="fab fa-steam me-2"></i>Ver en Steam
+                        </a>
+                        {% endif %}
+                        <div class="mt-2">
+                            <small class="text-muted">
+                                <i class="fas fa-calendar me-1"></i>
+                                Creado: {{ game.created|slice:":10" }}
+                            </small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            {% endfor %}
+        </div>
+        {% else %}
+        <div class="alert alert-info text-center">
+            <i class="fas fa-info-circle me-2"></i>No hay juegos disponibles desde la API.
+        </div>
+        {% endif %}
+    </div>
+</section>
+{% endif %}
+{% endblock %}
+
